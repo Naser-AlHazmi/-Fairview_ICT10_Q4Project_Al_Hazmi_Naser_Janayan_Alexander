@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Classmate List</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+
+        body {
+
+            background-image: linear-gradient(#323232, #00000000); background-repeat: no-repeat; background-size: cover;
+
+        }
+
+        .bck {
+
+            background-color: rgba(255, 255, 255, 0.5);
+
+            padding: 20px;
+
+            border-radius: 5px;
+
+            width: 800px;
+
+        }
+
+        .bck2 {
+
+            background-color: rgb(0, 0, 0, 0.5);
+
+            padding: 20px;
+
+            border-radius: 5px;
+
+            text-align: center;
+
+        }
+
+        .nav-bar {
+
+            background-color: rgba(50, 50, 50, 0.9);
+
+            padding: 15px;
+
+            margin-bottom: 30px;
+
+            border-radius: 5px;
+
+        }
+
+        .nav-bar a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin: 0 20px;
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            display: inline-block;
+
+        }
+
+        .nav-bar a:hover {
+
+            color: #FFD700;
+
+            transform: scale(1.1);
+
+        }
+
+    </style>
+
+</head>
+
+<body class="container mt-4"> 
+    
+    <script type="py" src="Main1.py"></script>
+
+    <center>
+
+        <!-- Navigation Bar -->
+        <div class="nav-bar" style="width: 1000px;">
+
+            <div style="display: flex; justify-content: space-around; align-items: center;">
+
+                <a href="index.html">🏠 Home</a>
+
+                <a href="Page1.html">👥 Classmates</a>
+
+                <a href="Page2.html">📋 Attendance</a>
+
+                <a href="Page3.html">📸 Photos</a>
+
+            </div>
+
+        </div>
+
+        <div class="container mt-4" style="width: 1000px;">
+
+            <div class="bck2">
+
+                <center>
+
+                    <div class="bck">
+
+                        <h1 class="mb-4 text-white" style="font-style: italic;">Grade 10 Classmate System</h1>
+                        <br>
+                        <h6 class="mb-4 text-white" style="font-style: italic; color: #323232;">Add and view your classmates easily</h6>
+
+                    </div>
+
+                </center>
+
+                <div class="bck3 mt-4">
+
+                    <form>
+
+                        <label for="name" class="form-label text-white">Name:</label>
+
+                        <input type="text" id="name" class="form-control mb-3" placeholder="Enter your name"/>
+
+                        <br><br>
+
+                        <label for="Section" class="form-label text-white">Section</label> 
+
+                        <input type="text" id="Section" class="form-control mb-3" placeholder="Enter your section"/>
+
+                        <br><br>
+
+                        <label for="Subject" class="form-label text-white">Subject</label>
+
+                        <input type="text" id="Subject" class="form-control mb-3" placeholder="Enter your subject"/>
+
+                        <br><br>
+
+                    </form>
+
+                    <div class="row justify-content-center">
+
+                        <div class="col-md-6">
+
+                            <button type="button" class="btn btn-primary" id="submit" py-click="add_classmates">Add Classmate</button>
+
+                        </div>
+
+                        <div class="col-md-6">
+
+                            <button type="button" class="btn btn-secondary" id="clear" py-click="list_classmates">Show List</button>
+
+                        </div>
+
+                    </div>
+
+                    <br><br>
+
+                    <center>
+
+                        <div class="bck">
+
+                            <h3 class="mb-4 text-white" style="font-style: italic;">Classmate List</h3>
+
+                            <div id="output" class="mt-3 text-white"></div>
+
+                        </div>
+
+                    </center>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </center>
+
+</body>
+
+</html>
