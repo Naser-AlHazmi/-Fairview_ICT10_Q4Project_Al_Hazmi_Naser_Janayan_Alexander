@@ -71,27 +71,3 @@ def generate_gallery():
 
 # Call the function to generate the gallery when the page loads
 generate_gallery()
-
-# Add instructions for adding photos
-instructions = f"""
-<div style="background-color: rgba(255, 255, 255, 0.1); padding: 20px; margin-top: 40px; border-radius: 10px; color: white; text-align: center;">
-    <h4>How to Add Your Photos:</h4>
-    <p>Replace the placeholder image files with your own photos:</p>
-    <ul style="list-style: none; padding: 0;">
-        <li>📷 math_lesson.jpg</li>
-        <li>📷 science_experiment.jpg</li>
-        <li>📷 group_discussion.jpg</li>
-        <li>📷 english_presentation.jpg</li>
-        <li>📷 class_project.jpg</li>
-        <li>📷 computer_lab.jpg</li>
-        <li>📷 field_trip.jpg</li>
-        <li>📷 class_assembly.jpg</li>
-    </ul>
-    <p style="font-size: 12px; margin-top: 15px;">Place all image files in the same folder as this HTML file.</p>
-    <p><strong>Total Photos: {len(class_activities)}</strong></p>
-</div>
-"""
-
-# Append instructions to gallery
-gallery_container = document.getElementById("gallery")
-gallery_container.innerHTML += instructions
